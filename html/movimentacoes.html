@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Movimentações - Gestão de Estoque</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="logo">- Gestão de Estoque</div>
+        <div class="nav-links">
+            <a href="produtos.html">Produtos</a>
+            <a href="movimentacoes.html" class="active">Movimentações</a>
+        </div>
+        <div class="user-info">
+            <span>Olá, <strong>Administrador</strong></span>
+            <button class="btn-red" onclick="window.location.href='login.html'">Sair</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h2>Gestão de Estoque</h2>
+            <p>Registre movimentações de entrada e saída</p>
+        </div>
+
+        <div class="controls">
+            <h3>Status do Estoque</h3>
+            <button class="btn-dark" onclick="window.location.href='nova_movimentacao.html'">+ Nova Movimentação</button>
+        </div>
+        
+        <table class="data-table mb-20">
+            <thead>
+                <tr><th>ID</th><th>Produto</th><th>Quantidade</th><th>Est. Mínimo</th><th>Status</th></tr>
+            </thead>
+            <tbody id="tabelaStatus">
+                </tbody>
+        </table>
+
+        <h3>Histórico de Movimentações</h3>
+        <table class="data-table">
+            <thead>
+                <tr><th>Data</th><th>Produto</th><th>Tipo</th><th>Quantidade</th></tr>
+            </thead>
+            <tbody id="tabelaHistorico">
+                </tbody>
+        </table>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Produtos - Gestão de Estoque</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="logo">- Gestão de Estoque</div>
+        <div class="nav-links">
+            <a href="produtos.html" class="active">Produtos</a>
+            <a href="movimentacoes.html">Movimentações</a>
+        </div>
+        <div class="user-info">
+            <span>Olá, <strong>Administrador</strong></span>
+            <button class="btn-red" onclick="window.location.href='login.html'">Sair</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h2>Cadastro de Produtos</h2>
+            <p>Gerencie o catálogo de produtos do sistema</p>
+        </div>
+        <div class="controls">
+            <input type="text" placeholder="Buscar produto por nome...">
+            <button class="btn-dark" onclick="window.location.href='cadastro_produto.html'">+ Novo Produto</button>
+        </div>
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>ID</th><th>Nome</th><th>Descrição</th><th>Preço (R$)</th><th>Estoque</th><th>Estoque Min.</th><th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabelaProdutos">
+                </tbody>
+        </table>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
