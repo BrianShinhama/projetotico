@@ -11,6 +11,7 @@ app.use(express.json()); // Permite que a API entenda dados enviados em JSON
 // 1. Configuração da Conexão com o Banco de Dados
 const db = mysql.createConnection({
     host: 'localhost',
+    port: 3307,        // Porta padrão do MySQL (confirme se é essa no seu XAMPP)
     user: 'root',         // Substitua pelo seu usuário do MySQL (geralmente é root)
     password: 'root',         // Substitua pela sua senha (no XAMPP costuma ser vazia)
     database: 'projetotico'   // Substitua pelo nome do banco onde você rodou aquele SQL
